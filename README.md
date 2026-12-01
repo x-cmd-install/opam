@@ -14,11 +14,11 @@ x install opam
 
 ## Code insight
 
-Total: **74,686** lines of code across **309** files in the top 5 languages.
+Total: **74,682** lines of code across **309** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| OCaml | 65,628 | 9,540 | 7,637 | 276 |
+| OCaml | 65,624 | 9,540 | 7,637 | 276 |
 | Bitbake | 3,084 | 0 | 485 | 3 |
 | Sh | 2,202 | 178 | 362 | 23 |
 | C | 1,148 | 158 | 197 | 5 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2.6.1` (2026-10-07)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-12-01
 - **Assets in release**: 28
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 96 · **Merged PRs**: 3018 · **Open PRs**: 187 · **Closed issues**: 2954 · **Open issues**: 733 · **Commits**: 12529
+- **Releases**: 96 · **Merged PRs**: 3021 · **Open PRs**: 185 · **Closed issues**: 2954 · **Open issues**: 733 · **Commits**: 12535
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 6 | 17 | 1 | 12 | 25 |
-| last60d | 2026-10-01 | 1 | 17 | 35 | 5 | 29 | 50 |
-| 90d | 2026-09-01 | 3 | 39 | 47 | 10 | 42 | 108 |
-| last180d | 2026-06-03 | 7 | 106 | 72 | 30 | 96 | 304 |
-| 360d | 2025-12-05 | 8 | 162 | 87 | 47 | 124 | 473 |
-| last720d | 2024-12-10 | 18 | 361 | 128 | 120 | 265 | 1058 |
+| 30d | 2026-11-01 | 0 | 9 | 15 | 1 | 12 | 31 |
+| last60d | 2026-10-02 | 1 | 20 | 33 | 5 | 29 | 56 |
+| 90d | 2026-09-02 | 3 | 41 | 44 | 10 | 40 | 114 |
+| last180d | 2026-06-04 | 7 | 109 | 68 | 30 | 96 | 310 |
+| 360d | 2025-12-06 | 8 | 165 | 85 | 47 | 124 | 479 |
+| last720d | 2024-12-11 | 18 | 362 | 126 | 120 | 265 | 1063 |
 
 ## Release assets
 
@@ -107,4 +107,4 @@ Install metadata for opam lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:42:36Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:56:32Z._
