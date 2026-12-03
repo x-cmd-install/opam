@@ -14,11 +14,11 @@ x install opam
 
 ## Code insight
 
-Total: **74,682** lines of code across **309** files in the top 5 languages.
+Total: **74,688** lines of code across **309** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| OCaml | 65,624 | 9,540 | 7,637 | 276 |
+| OCaml | 65,630 | 9,545 | 7,638 | 276 |
 | Bitbake | 3,084 | 0 | 485 | 3 |
 | Sh | 2,202 | 178 | 362 | 23 |
 | C | 1,148 | 158 | 197 | 5 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2.6.1` (2026-10-07)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-02
 - **Assets in release**: 28
 
 ## Popularity
 
-- **Stars**: 1,391 · **Forks**: 415 · **Open issues**: 3,687 · **Contributors**: 175
+- **Stars**: 1,391 · **Forks**: 415 · **Open issues**: 3,689 · **Contributors**: 175
 
 ## Totals (cumulative)
 
-- **Releases**: 96 · **Merged PRs**: 3021 · **Open PRs**: 185 · **Closed issues**: 2954 · **Open issues**: 733 · **Commits**: 12535
+- **Releases**: 96 · **Merged PRs**: 3022 · **Open PRs**: 184 · **Closed issues**: 2954 · **Open issues**: 735 · **Commits**: 12537
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 9 | 15 | 1 | 12 | 31 |
-| last60d | 2026-10-02 | 1 | 20 | 33 | 5 | 29 | 56 |
-| 90d | 2026-09-02 | 3 | 41 | 44 | 10 | 40 | 114 |
-| last180d | 2026-06-04 | 7 | 109 | 68 | 30 | 96 | 310 |
-| 360d | 2025-12-06 | 8 | 165 | 85 | 47 | 124 | 479 |
-| last720d | 2024-12-11 | 18 | 362 | 126 | 120 | 265 | 1063 |
+| 30d | 2026-11-03 | 0 | 9 | 14 | 1 | 14 | 33 |
+| last60d | 2026-10-04 | 1 | 21 | 29 | 5 | 31 | 58 |
+| 90d | 2026-09-04 | 3 | 42 | 43 | 10 | 42 | 116 |
+| last180d | 2026-06-06 | 7 | 108 | 67 | 30 | 98 | 312 |
+| 360d | 2025-12-08 | 8 | 166 | 83 | 47 | 126 | 481 |
+| last720d | 2024-12-13 | 18 | 362 | 125 | 120 | 267 | 1052 |
 
 ## Release assets
 
@@ -107,4 +107,4 @@ Install metadata for opam lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:56:32Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T00:38:29Z._
