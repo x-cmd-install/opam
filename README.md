@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,391 · **Forks**: 415 · **Open issues**: 3,690 · **Contributors**: 175
+- **Stars**: 1,392 · **Forks**: 415 · **Open issues**: 3,690 · **Contributors**: 175
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 0 | 10 | 9 | 1 | 15 | 33 |
-| last60d | 2026-10-08 | 0 | 15 | 24 | 5 | 24 | 45 |
-| 90d | 2026-09-08 | 3 | 38 | 36 | 10 | 41 | 102 |
-| last180d | 2026-06-10 | 7 | 107 | 61 | 28 | 97 | 308 |
-| 360d | 2025-12-12 | 8 | 166 | 77 | 47 | 125 | 475 |
-| last720d | 2024-12-17 | 18 | 363 | 119 | 119 | 268 | 1055 |
+| 30d | 2026-11-08 | 0 | 10 | 9 | 1 | 15 | 33 |
+| last60d | 2026-10-09 | 0 | 15 | 23 | 5 | 24 | 45 |
+| 90d | 2026-09-09 | 2 | 38 | 35 | 10 | 41 | 102 |
+| last180d | 2026-06-11 | 7 | 107 | 61 | 28 | 95 | 308 |
+| 360d | 2025-12-13 | 8 | 166 | 77 | 47 | 125 | 475 |
+| last720d | 2024-12-18 | 18 | 363 | 119 | 119 | 268 | 1044 |
 
 ## Release assets
 
@@ -107,4 +107,4 @@ Install metadata for opam lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261207.yml` · 2026-12-07T09:29:49Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:13:36Z._
