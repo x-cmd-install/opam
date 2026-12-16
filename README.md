@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 8 | 8 | 1 | 14 | 14 |
-| last60d | 2026-10-16 | 0 | 11 | 16 | 4 | 19 | 37 |
-| 90d | 2026-09-16 | 2 | 34 | 33 | 10 | 38 | 87 |
-| last180d | 2026-06-18 | 7 | 107 | 61 | 29 | 93 | 302 |
-| 360d | 2025-12-20 | 8 | 163 | 76 | 48 | 123 | 472 |
-| last720d | 2024-12-25 | 18 | 362 | 119 | 119 | 267 | 1043 |
+| 30d | 2026-11-16 | 0 | 8 | 6 | 1 | 13 | 14 |
+| last60d | 2026-10-17 | 0 | 11 | 16 | 4 | 18 | 37 |
+| 90d | 2026-09-17 | 2 | 31 | 33 | 9 | 38 | 87 |
+| last180d | 2026-06-19 | 7 | 107 | 61 | 29 | 92 | 302 |
+| 360d | 2025-12-21 | 8 | 163 | 76 | 48 | 123 | 472 |
+| last720d | 2024-12-26 | 18 | 362 | 119 | 119 | 267 | 1043 |
 
 ## Release assets
 
@@ -107,4 +107,4 @@ Install metadata for opam lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:44:46Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:27:58Z._
