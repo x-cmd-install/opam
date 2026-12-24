@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 5 | 7 | 1 | 12 | 16 |
-| last60d | 2026-10-24 | 0 | 13 | 15 | 3 | 18 | 42 |
-| 90d | 2026-09-24 | 1 | 28 | 31 | 6 | 37 | 80 |
-| last180d | 2026-06-26 | 7 | 102 | 60 | 28 | 93 | 279 |
-| 360d | 2025-12-28 | 8 | 165 | 76 | 48 | 125 | 477 |
-| last720d | 2025-01-02 | 18 | 365 | 118 | 118 | 267 | 1049 |
+| 30d | 2026-11-24 | 0 | 5 | 7 | 1 | 12 | 16 |
+| last60d | 2026-10-25 | 0 | 13 | 15 | 2 | 18 | 42 |
+| 90d | 2026-09-25 | 1 | 28 | 31 | 6 | 37 | 80 |
+| last180d | 2026-06-27 | 7 | 99 | 60 | 28 | 93 | 279 |
+| 360d | 2025-12-29 | 8 | 165 | 76 | 48 | 125 | 477 |
+| last720d | 2025-01-03 | 18 | 365 | 118 | 118 | 267 | 1049 |
 
 ## Release assets
 
@@ -100,7 +100,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **131** distros on [repology.org](https://repology.org/project/opam). **33** are ✅ on the latest upstream release, **78** are ⚠️ on an older version.
+Reported by **132** distros on [repology.org](https://repology.org/project/opam). **33** are ✅ on the latest upstream release, **78** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -126,4 +126,4 @@ Install metadata for opam lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T07:15:21Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T07:00:44Z._
