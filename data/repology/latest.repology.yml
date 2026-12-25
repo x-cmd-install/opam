@@ -1,29 +1,238 @@
-- repo: nix_unstable
-  srcname: opam
-  visiblename: opam
-  version: 2.6.1
-  origversion: null
-  status: newest
-  summary: Package manager for OCaml
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - LGPL-2.1-only
-- repo: apertis_v2025
-  subrepo: v2025/development
+- repo: deepin_23
+  subrepo: main
   srcname: opam
   binnames:
     - opam
     - opam-doc
     - opam-installer
   visiblename: opam
-  version: 2.1.2
-  origversion: 2.1.2-1+deb12u2+apertis0
+  version: 2.1.5
+  origversion: 2.1.5-1deepin1+rb1
   status: outdated
   maintainers:
     - debian-ocaml-maint@lists.debian.org
     - mehdi@debian.org
     - nicoo@debian.org
+  categories:
+    - ocaml
+- repo: deepin_25
+  subrepo: main
+  srcname: opam
+  binnames:
+    - opam
+    - opam-doc
+    - opam-installer
+  visiblename: opam
+  version: 2.1.5
+  origversion: 2.1.5-1deepin1+rb1
+  status: outdated
+  maintainers:
+    - debian-ocaml-maint@lists.debian.org
+    - mehdi@debian.org
+    - nicoo@debian.org
+  categories:
+    - ocaml
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: opam
+  binnames:
+    - opam
+    - opam-doc
+    - opam-installer
+  visiblename: opam
+  version: 2.0.8
+  origversion: 2.0.8-1
+  status: outdated
+  maintainers:
+    - debian-ocaml-maint@lists.debian.org
+    - mehdi@debian.org
+    - nicoo@debian.org
+  categories:
+    - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: opam
+  binnames:
+    - opam
+    - opam-doc
+    - opam-installer
+  visiblename: opam
+  version: 2.6.1
+  origversion: 2.6.1-1
+  status: newest
+  maintainers:
+    - debian-ocaml-maint@lists.debian.org
+    - glondu@debian.org
+    - mehdi@debian.org
+    - nicoo@debian.org
+  categories:
+    - misc
+- repo: cygwin
+  srcname: opam
+  binname: opam-installer
+  visiblename: opam-installer
+  version: 2.0.7
+  origversion: 2.0.7-1
+  status: outdated
+  summary: a source-based package manager for OCaml
+  maintainers:
+    - andy.li@cygwin
+  categories:
+    - Libs
+- repo: slackbuilds
+  srcname: system/opam
+  visiblename: system/opam
+  version: 2.1.2
+  origversion: null
+  status: outdated
+  categories:
+    - system
+- repo: chimera
+  subrepo: user
+  srcname: opam
+  binname: opam-man
+  visiblename: opam-man
+  version: 2.6.1
+  origversion: 2.6.1-r0
+  status: newest
+  summary: OCaml package manager (manual pages)
+  licenses:
+    - LGPL-2.1-only WITH OCaml-LGPL-linking-exception
+- repo: chromebrew
+  srcname: opam
+  visiblename: opam
+  version: 2.6.1
+  origversion: null
+  status: newest
+  summary: OCaml package manager
+  licenses:
+    - LGPL-2.1-with-linking-exception
+- repo: homebrew
+  srcname: opam
+  visiblename: opam
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: OCaml package manager
+- repo: kali_rolling
+  subrepo: main
+  srcname: opam
+  binnames:
+    - opam
+    - opam-doc
+    - opam-installer
+  visiblename: opam
+  version: 2.6.1
+  origversion: 2.6.1-1
+  status: newest
+  maintainers:
+    - debian-ocaml-maint@lists.debian.org
+    - glondu@debian.org
+    - mehdi@debian.org
+    - nicoo@debian.org
+  categories:
+    - misc
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: opam
+  binname: opam
+  visiblename: opam
+  version: 2.6.1
+  origversion: 2.6.1-1
+  status: newest
+  summary: OCaml package manager
+  licenses:
+    - LGPL-2.1-only
+- repo: cygwin
+  srcname: opam
+  binname: opam
+  visiblename: opam
+  version: 2.0.7
+  origversion: 2.0.7-1
+  status: outdated
+  summary: a source-based package manager for OCaml
+  maintainers:
+    - andy.li@cygwin
+  categories:
+    - Libs
+- repo: alpine_3_18
+  subrepo: community
+  srcname: opam
+  binname: opam
+  visiblename: opam
+  version: 2.1.4
+  origversion: 2.1.4-r1
+  status: outdated
+  summary: OCaml Package Manager
+  maintainers:
+    - kit.ty.kate@disroot.org
+  licenses:
+    - LGPL-2.1-only WITH OCaml-LGPL-linking-exception
+- repo: alpine_3_18
+  subrepo: community
+  srcname: opam
+  binname: opam-doc
+  visiblename: opam-doc
+  version: 2.1.4
+  origversion: 2.1.4-r1
+  status: outdated
+  summary: OCaml Package Manager (documentation)
+  maintainers:
+    - kit.ty.kate@disroot.org
+  licenses:
+    - LGPL-2.1-only WITH OCaml-LGPL-linking-exception
+- repo: alpine_3_19
+  subrepo: community
+  srcname: opam
+  binname: opam
+  visiblename: opam
+  version: 2.1.5
+  origversion: 2.1.5-r1
+  status: outdated
+  summary: OCaml Package Manager
+  maintainers:
+    - kit.ty.kate@disroot.org
+  licenses:
+    - LGPL-2.1-only WITH OCaml-LGPL-linking-exception
+- repo: alpine_3_19
+  subrepo: community
+  srcname: opam
+  binname: opam-doc
+  visiblename: opam-doc
+  version: 2.1.5
+  origversion: 2.1.5-r1
+  status: outdated
+  summary: OCaml Package Manager (documentation)
+  maintainers:
+    - kit.ty.kate@disroot.org
+  licenses:
+    - LGPL-2.1-only WITH OCaml-LGPL-linking-exception
+- repo: alpine_3_20
+  subrepo: community
+  srcname: opam
+  binname: opam
+  visiblename: opam
+  version: 2.1.6
+  origversion: 2.1.6-r0
+  status: outdated
+  summary: OCaml Package Manager
+  maintainers:
+    - kit.ty.kate@disroot.org
+  licenses:
+    - LGPL-2.1-only WITH OCaml-LGPL-linking-exception
+- repo: alpine_3_20
+  subrepo: community
+  srcname: opam
+  binname: opam-doc
+  visiblename: opam-doc
+  version: 2.1.6
+  origversion: 2.1.6-r0
+  status: outdated
+  summary: OCaml Package Manager (documentation)
+  maintainers:
+    - kit.ty.kate@disroot.org
+  licenses:
+    - LGPL-2.1-only WITH OCaml-LGPL-linking-exception
 - repo: alpine_3_21
   subrepo: community
   srcname: opam
@@ -37,102 +246,125 @@
     - kit.ty.kate@disroot.org
   licenses:
     - LGPL-2.1-only WITH OCaml-LGPL-linking-exception
-- repo: apertis_v2026
-  subrepo: v2026/development
+- repo: alpine_3_21
+  subrepo: community
   srcname: opam
-  binnames:
-    - opam
-    - opam-doc
-    - opam-installer
+  binname: opam-doc
+  visiblename: opam-doc
+  version: 2.3.0
+  origversion: 2.3.0-r1
+  status: outdated
+  summary: OCaml Package Manager (documentation)
+  maintainers:
+    - kit.ty.kate@disroot.org
+  licenses:
+    - LGPL-2.1-only WITH OCaml-LGPL-linking-exception
+- repo: alpine_3_22
+  subrepo: community
+  srcname: opam
+  binname: opam
   visiblename: opam
   version: 2.3.0
-  origversion: 2.3.0-1+deb13u2+apertis0
-  status: outdated
-  maintainers:
-    - debian-ocaml-maint@lists.debian.org
-    - glondu@debian.org
-    - mehdi@debian.org
-    - nicoo@debian.org
-- repo: alpine_3_18
-  subrepo: community
-  srcname: opam
-  binname: opam
-  visiblename: opam
-  version: 2.1.4
-  origversion: 2.1.4-r1
+  origversion: 2.3.0-r1
   status: outdated
   summary: OCaml Package Manager
   maintainers:
     - kit.ty.kate@disroot.org
   licenses:
     - LGPL-2.1-only WITH OCaml-LGPL-linking-exception
-- repo: alpine_3_18
+- repo: alpine_3_22
   subrepo: community
   srcname: opam
   binname: opam-doc
   visiblename: opam-doc
-  version: 2.1.4
-  origversion: 2.1.4-r1
+  version: 2.3.0
+  origversion: 2.3.0-r1
   status: outdated
   summary: OCaml Package Manager (documentation)
   maintainers:
     - kit.ty.kate@disroot.org
   licenses:
     - LGPL-2.1-only WITH OCaml-LGPL-linking-exception
-- repo: alpine_3_19
+- repo: alpine_3_23
   subrepo: community
   srcname: opam
   binname: opam
   visiblename: opam
-  version: 2.1.5
-  origversion: 2.1.5-r1
+  version: 2.5.2
+  origversion: 2.5.2-r0
   status: outdated
   summary: OCaml Package Manager
   maintainers:
-    - kit.ty.kate@disroot.org
+    - kit-ty-kate@exn.st
   licenses:
     - LGPL-2.1-only WITH OCaml-LGPL-linking-exception
-- repo: alpine_3_19
+- repo: alpine_3_23
   subrepo: community
   srcname: opam
   binname: opam-doc
   visiblename: opam-doc
-  version: 2.1.5
-  origversion: 2.1.5-r1
+  version: 2.5.2
+  origversion: 2.5.2-r0
   status: outdated
   summary: OCaml Package Manager (documentation)
   maintainers:
-    - kit.ty.kate@disroot.org
+    - kit-ty-kate@exn.st
   licenses:
     - LGPL-2.1-only WITH OCaml-LGPL-linking-exception
-- repo: alpine_3_20
+- repo: alpine_3_24
   subrepo: community
   srcname: opam
   binname: opam
   visiblename: opam
-  version: 2.1.6
-  origversion: 2.1.6-r0
+  version: 2.5.2
+  origversion: 2.5.2-r1
   status: outdated
   summary: OCaml Package Manager
   maintainers:
-    - kit.ty.kate@disroot.org
+    - kit-ty-kate@exn.st
   licenses:
     - LGPL-2.1-only WITH OCaml-LGPL-linking-exception
-- repo: alpine_3_20
+- repo: alpine_3_24
   subrepo: community
   srcname: opam
   binname: opam-doc
   visiblename: opam-doc
-  version: 2.1.6
-  origversion: 2.1.6-r0
+  version: 2.5.2
+  origversion: 2.5.2-r1
   status: outdated
   summary: OCaml Package Manager (documentation)
   maintainers:
-    - kit.ty.kate@disroot.org
+    - kit-ty-kate@exn.st
   licenses:
     - LGPL-2.1-only WITH OCaml-LGPL-linking-exception
-- repo: arch
-  subrepo: extra
+- repo: alpine_3_25
+  subrepo: community
+  srcname: opam
+  binname: opam
+  visiblename: opam
+  version: 2.6.1
+  origversion: 2.6.1-r0
+  status: newest
+  summary: OCaml Package Manager
+  maintainers:
+    - kit-ty-kate@exn.st
+  licenses:
+    - LGPL-2.1-only WITH OCaml-LGPL-linking-exception
+- repo: alpine_3_25
+  subrepo: community
+  srcname: opam
+  binname: opam-doc
+  visiblename: opam-doc
+  version: 2.6.1
+  origversion: 2.6.1-r0
+  status: newest
+  summary: OCaml Package Manager (documentation)
+  maintainers:
+    - kit-ty-kate@exn.st
+  licenses:
+    - LGPL-2.1-only WITH OCaml-LGPL-linking-exception
+- repo: artix
+  subrepo: world
   srcname: opam
   binname: opam
   visiblename: opam
@@ -142,139 +374,6 @@
   summary: OCaml package manager
   licenses:
     - LGPL-2.1-only
-- repo: alpine_3_21
-  subrepo: community
-  srcname: opam
-  binname: opam-doc
-  visiblename: opam-doc
-  version: 2.3.0
-  origversion: 2.3.0-r1
-  status: outdated
-  summary: OCaml Package Manager (documentation)
-  maintainers:
-    - kit.ty.kate@disroot.org
-  licenses:
-    - LGPL-2.1-only WITH OCaml-LGPL-linking-exception
-- repo: alpine_3_22
-  subrepo: community
-  srcname: opam
-  binname: opam
-  visiblename: opam
-  version: 2.3.0
-  origversion: 2.3.0-r1
-  status: outdated
-  summary: OCaml Package Manager
-  maintainers:
-    - kit.ty.kate@disroot.org
-  licenses:
-    - LGPL-2.1-only WITH OCaml-LGPL-linking-exception
-- repo: alpine_3_22
-  subrepo: community
-  srcname: opam
-  binname: opam-doc
-  visiblename: opam-doc
-  version: 2.3.0
-  origversion: 2.3.0-r1
-  status: outdated
-  summary: OCaml Package Manager (documentation)
-  maintainers:
-    - kit.ty.kate@disroot.org
-  licenses:
-    - LGPL-2.1-only WITH OCaml-LGPL-linking-exception
-- repo: alpine_3_23
-  subrepo: community
-  srcname: opam
-  binname: opam
-  visiblename: opam
-  version: 2.5.2
-  origversion: 2.5.2-r0
-  status: outdated
-  summary: OCaml Package Manager
-  maintainers:
-    - kit-ty-kate@exn.st
-  licenses:
-    - LGPL-2.1-only WITH OCaml-LGPL-linking-exception
-- repo: alpine_3_23
-  subrepo: community
-  srcname: opam
-  binname: opam-doc
-  visiblename: opam-doc
-  version: 2.5.2
-  origversion: 2.5.2-r0
-  status: outdated
-  summary: OCaml Package Manager (documentation)
-  maintainers:
-    - kit-ty-kate@exn.st
-  licenses:
-    - LGPL-2.1-only WITH OCaml-LGPL-linking-exception
-- repo: alpine_3_24
-  subrepo: community
-  srcname: opam
-  binname: opam
-  visiblename: opam
-  version: 2.5.2
-  origversion: 2.5.2-r1
-  status: outdated
-  summary: OCaml Package Manager
-  maintainers:
-    - kit-ty-kate@exn.st
-  licenses:
-    - LGPL-2.1-only WITH OCaml-LGPL-linking-exception
-- repo: apertis_v2027
-  subrepo: v2027dev1/development
-  srcname: opam
-  binnames:
-    - opam
-    - opam-doc
-    - opam-installer
-  visiblename: opam
-  version: 2.3.0
-  origversion: 2.3.0-1+apertis0
-  status: outdated
-  maintainers:
-    - debian-ocaml-maint@lists.debian.org
-    - glondu@debian.org
-    - mehdi@debian.org
-    - nicoo@debian.org
-- repo: alpine_3_24
-  subrepo: community
-  srcname: opam
-  binname: opam-doc
-  visiblename: opam-doc
-  version: 2.5.2
-  origversion: 2.5.2-r1
-  status: outdated
-  summary: OCaml Package Manager (documentation)
-  maintainers:
-    - kit-ty-kate@exn.st
-  licenses:
-    - LGPL-2.1-only WITH OCaml-LGPL-linking-exception
-- repo: alpine_3_25
-  subrepo: community
-  srcname: opam
-  binname: opam
-  visiblename: opam
-  version: 2.6.1
-  origversion: 2.6.1-r0
-  status: newest
-  summary: OCaml Package Manager
-  maintainers:
-    - kit-ty-kate@exn.st
-  licenses:
-    - LGPL-2.1-only WITH OCaml-LGPL-linking-exception
-- repo: alpine_3_25
-  subrepo: community
-  srcname: opam
-  binname: opam-doc
-  visiblename: opam-doc
-  version: 2.6.1
-  origversion: 2.6.1-r0
-  status: newest
-  summary: OCaml Package Manager (documentation)
-  maintainers:
-    - kit-ty-kate@exn.st
-  licenses:
-    - LGPL-2.1-only WITH OCaml-LGPL-linking-exception
 - repo: alpine_edge
   subrepo: community
   srcname: opam
@@ -421,6 +520,64 @@
     - debian-ocaml-maint@lists.debian.org
     - mehdi@debian.org
     - nicoo@debian.org
+- repo: apertis_v2025
+  subrepo: v2025/development
+  srcname: opam
+  binnames:
+    - opam
+    - opam-doc
+    - opam-installer
+  visiblename: opam
+  version: 2.1.2
+  origversion: 2.1.2-1+deb12u2+apertis0
+  status: outdated
+  maintainers:
+    - debian-ocaml-maint@lists.debian.org
+    - mehdi@debian.org
+    - nicoo@debian.org
+- repo: apertis_v2026
+  subrepo: v2026/development
+  srcname: opam
+  binnames:
+    - opam
+    - opam-doc
+    - opam-installer
+  visiblename: opam
+  version: 2.3.0
+  origversion: 2.3.0-1+deb13u2+apertis0
+  status: outdated
+  maintainers:
+    - debian-ocaml-maint@lists.debian.org
+    - glondu@debian.org
+    - mehdi@debian.org
+    - nicoo@debian.org
+- repo: apertis_v2027
+  subrepo: v2027dev1/development
+  srcname: opam
+  binnames:
+    - opam
+    - opam-doc
+    - opam-installer
+  visiblename: opam
+  version: 2.3.0
+  origversion: 2.3.0-1+apertis0
+  status: outdated
+  maintainers:
+    - debian-ocaml-maint@lists.debian.org
+    - glondu@debian.org
+    - mehdi@debian.org
+    - nicoo@debian.org
+- repo: arch
+  subrepo: extra
+  srcname: opam
+  binname: opam
+  visiblename: opam
+  version: 2.6.1
+  origversion: 2.6.1-2
+  status: newest
+  summary: OCaml package manager
+  licenses:
+    - LGPL-2.1-only
 - repo: aur
   srcname: opam-git
   binname: opam-git
@@ -433,17 +590,6 @@
     - matthewq337@aur
   licenses:
     - GPL
-- repo: artix
-  subrepo: world
-  srcname: opam
-  binname: opam
-  visiblename: opam
-  version: 2.6.1
-  origversion: 2.6.1-1
-  status: newest
-  summary: OCaml package manager
-  licenses:
-    - LGPL-2.1-only
 - repo: chimera
   subrepo: user
   srcname: opam
@@ -466,50 +612,6 @@
   summary: OCaml package manager (documentation)
   licenses:
     - LGPL-2.1-only WITH OCaml-LGPL-linking-exception
-- repo: chimera
-  subrepo: user
-  srcname: opam
-  binname: opam-man
-  visiblename: opam-man
-  version: 2.6.1
-  origversion: 2.6.1-r0
-  status: newest
-  summary: OCaml package manager (manual pages)
-  licenses:
-    - LGPL-2.1-only WITH OCaml-LGPL-linking-exception
-- repo: chromebrew
-  srcname: opam
-  visiblename: opam
-  version: 2.6.1
-  origversion: null
-  status: newest
-  summary: OCaml package manager
-  licenses:
-    - LGPL-2.1-with-linking-exception
-- repo: cygwin
-  srcname: opam
-  binname: opam
-  visiblename: opam
-  version: 2.0.7
-  origversion: 2.0.7-1
-  status: outdated
-  summary: a source-based package manager for OCaml
-  maintainers:
-    - andy.li@cygwin
-  categories:
-    - Libs
-- repo: cygwin
-  srcname: opam
-  binname: opam-installer
-  visiblename: opam-installer
-  version: 2.0.7
-  origversion: 2.0.7-1
-  status: outdated
-  summary: a source-based package manager for OCaml
-  maintainers:
-    - andy.li@cygwin
-  categories:
-    - Libs
 - repo: debian_11
   subrepo: bullseye/main
   srcname: opam
@@ -545,23 +647,6 @@
   categories:
     - misc
 - repo: debian_12
-  subrepo: bookworm-security/main
-  srcname: opam
-  binnames:
-    - opam
-    - opam-doc
-    - opam-installer
-  visiblename: opam
-  version: 2.1.2
-  origversion: 2.1.2-1+deb12u2
-  status: outdated
-  maintainers:
-    - debian-ocaml-maint@lists.debian.org
-    - mehdi@debian.org
-    - nicoo@debian.org
-  categories:
-    - misc
-- repo: debian_12
   subrepo: bookworm/main
   srcname: opam
   binnames:
@@ -571,6 +656,23 @@
   visiblename: opam
   version: 2.1.2
   origversion: 2.1.2-1+deb12u1
+  status: outdated
+  maintainers:
+    - debian-ocaml-maint@lists.debian.org
+    - mehdi@debian.org
+    - nicoo@debian.org
+  categories:
+    - misc
+- repo: debian_12
+  subrepo: bookworm-security/main
+  srcname: opam
+  binnames:
+    - opam
+    - opam-doc
+    - opam-installer
+  visiblename: opam
+  version: 2.1.2
+  origversion: 2.1.2-1+deb12u2
   status: outdated
   maintainers:
     - debian-ocaml-maint@lists.debian.org
@@ -650,75 +752,6 @@
     - nicoo@debian.org
   categories:
     - misc
-- repo: deepin_23
-  subrepo: main
-  srcname: opam
-  binnames:
-    - opam
-    - opam-doc
-    - opam-installer
-  visiblename: opam
-  version: 2.1.5
-  origversion: 2.1.5-1deepin1+rb1
-  status: outdated
-  maintainers:
-    - debian-ocaml-maint@lists.debian.org
-    - mehdi@debian.org
-    - nicoo@debian.org
-  categories:
-    - ocaml
-- repo: deepin_25
-  subrepo: main
-  srcname: opam
-  binnames:
-    - opam
-    - opam-doc
-    - opam-installer
-  visiblename: opam
-  version: 2.1.5
-  origversion: 2.1.5-1deepin1+rb1
-  status: outdated
-  maintainers:
-    - debian-ocaml-maint@lists.debian.org
-    - mehdi@debian.org
-    - nicoo@debian.org
-  categories:
-    - ocaml
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: opam
-  binnames:
-    - opam
-    - opam-doc
-    - opam-installer
-  visiblename: opam
-  version: 2.0.8
-  origversion: 2.0.8-1
-  status: outdated
-  maintainers:
-    - debian-ocaml-maint@lists.debian.org
-    - mehdi@debian.org
-    - nicoo@debian.org
-  categories:
-    - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: opam
-  binnames:
-    - opam
-    - opam-doc
-    - opam-installer
-  visiblename: opam
-  version: 2.6.1
-  origversion: 2.6.1-1
-  status: newest
-  maintainers:
-    - debian-ocaml-maint@lists.debian.org
-    - glondu@debian.org
-    - mehdi@debian.org
-    - nicoo@debian.org
-  categories:
-    - misc
 - repo: exherbo
   subrepo: ocaml-unofficial
   srcname: dev-ocaml/opam
@@ -749,21 +782,6 @@
   categories:
     - Unspecified
 - repo: fedora_41
-  subrepo: updates
-  srcname: opam
-  binnames:
-    - opam
-    - opam-installer
-  visiblename: opam
-  version: 2.3.0
-  origversion: 2.3.0-2.fc41
-  status: outdated
-  summary: Source-based package manager for OCaml
-  licenses:
-    - LGPL-2.1-only WITH OCaml-LGPL-linking-exception
-  categories:
-    - Unspecified
-- repo: fedora_41
   subrepo: release
   srcname: opam
   binnames:
@@ -773,6 +791,21 @@
   version: 2.2.1
   origversion: 2.2.1-1.fc41
   status: legacy
+  summary: Source-based package manager for OCaml
+  licenses:
+    - LGPL-2.1-only WITH OCaml-LGPL-linking-exception
+  categories:
+    - Unspecified
+- repo: fedora_41
+  subrepo: updates
+  srcname: opam
+  binnames:
+    - opam
+    - opam-installer
+  visiblename: opam
+  version: 2.3.0
+  origversion: 2.3.0-2.fc41
+  status: outdated
   summary: Source-based package manager for OCaml
   licenses:
     - LGPL-2.1-only WITH OCaml-LGPL-linking-exception
@@ -808,30 +841,6 @@
     - LGPL-2.1-only WITH OCaml-LGPL-linking-exception
   categories:
     - Unspecified
-- repo: scoop
-  subrepo: main
-  binname: opam
-  visiblename: opam
-  version: 2.6.1
-  origversion: null
-  status: newest
-  licenses:
-    - LGPL-2.1-only
-- repo: fedora_43
-  subrepo: updates
-  srcname: opam
-  binnames:
-    - opam
-    - opam-installer
-  visiblename: opam
-  version: 2.5.2
-  origversion: 2.5.2-1.fc43
-  status: outdated
-  summary: Source-based package manager for OCaml
-  licenses:
-    - LGPL-2.1-only WITH OCaml-LGPL-linking-exception
-  categories:
-    - Unspecified
 - repo: fedora_43
   subrepo: release
   srcname: opam
@@ -842,6 +851,21 @@
   version: 2.4.1
   origversion: 2.4.1-1.fc43
   status: legacy
+  summary: Source-based package manager for OCaml
+  licenses:
+    - LGPL-2.1-only WITH OCaml-LGPL-linking-exception
+  categories:
+    - Unspecified
+- repo: fedora_43
+  subrepo: updates
+  srcname: opam
+  binnames:
+    - opam
+    - opam-installer
+  visiblename: opam
+  version: 2.5.2
+  origversion: 2.5.2-1.fc43
+  status: outdated
   summary: Source-based package manager for OCaml
   licenses:
     - LGPL-2.1-only WITH OCaml-LGPL-linking-exception
@@ -892,6 +916,28 @@
     - LGPL-2.1-only WITH OCaml-LGPL-linking-exception
   categories:
     - Unspecified
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: opam
+  binname: opam
+  visiblename: opam
+  version: 2.6.1
+  origversion: 2.6.1-2
+  status: newest
+  summary: OCaml package manager
+  licenses:
+    - LGPL-2.1-only
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: opam
+  binname: opam
+  visiblename: opam
+  version: 2.6.1
+  origversion: 2.6.1-2
+  status: newest
+  summary: OCaml package manager
+  licenses:
+    - LGPL-2.1-only
 - repo: fedora_45
   subrepo: release
   srcname: opam
@@ -1040,31 +1086,6 @@
   origversion: null
   status: newest
   summary: OCaml package manager
-- repo: homebrew
-  srcname: opam
-  visiblename: opam
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: OCaml package manager
-- repo: kali_rolling
-  subrepo: main
-  srcname: opam
-  binnames:
-    - opam
-    - opam-doc
-    - opam-installer
-  visiblename: opam
-  version: 2.6.1
-  origversion: 2.6.1-1
-  status: newest
-  maintainers:
-    - debian-ocaml-maint@lists.debian.org
-    - glondu@debian.org
-    - mehdi@debian.org
-    - nicoo@debian.org
-  categories:
-    - misc
 - repo: liguros_stable
   srcname: dev-ml/opam
   visiblename: dev-ml/opam
@@ -1143,14 +1164,6 @@
     - LGPL-2.1-with-linking-exception
   categories:
     - dev-ml
-- repo: slackbuilds
-  srcname: system/opam
-  visiblename: system/opam
-  version: 2.1.2
-  origversion: null
-  status: outdated
-  categories:
-    - system
 - repo: liguros_develop
   srcname: dev-ml/opam
   visiblename: dev-ml/opam
@@ -1235,39 +1248,6 @@
     - LGPL-2.1-only WITH OCaml-LGPL-linking-exception
   categories:
     - Development/OCaml
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: opam
-  binname: opam
-  visiblename: opam
-  version: 2.6.1
-  origversion: 2.6.1-1
-  status: newest
-  summary: OCaml package manager
-  licenses:
-    - LGPL-2.1-only
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: opam
-  binname: opam
-  visiblename: opam
-  version: 2.6.1
-  origversion: 2.6.1-2
-  status: newest
-  summary: OCaml package manager
-  licenses:
-    - LGPL-2.1-only
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: opam
-  binname: opam
-  visiblename: opam
-  version: 2.6.1
-  origversion: 2.6.1-2
-  status: newest
-  summary: OCaml package manager
-  licenses:
-    - LGPL-2.1-only
 - repo: nix_stable_24_05
   srcname: opam
   visiblename: opam
@@ -1347,6 +1327,17 @@
     - fallback-mnt-nix@repology
   licenses:
     - LGPL-2.1-only
+- repo: nix_unstable
+  srcname: opam
+  visiblename: opam
+  version: 2.6.1
+  origversion: null
+  status: newest
+  summary: Package manager for OCaml
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - LGPL-2.1-only
 - repo: openbsd
   srcname: sysutils/opam
   binname: opam
@@ -1394,23 +1385,6 @@
   categories:
     - Unspecified
 - repo: pardus_21
-  subrepo: main
-  srcname: opam
-  binnames:
-    - opam
-    - opam-doc
-    - opam-installer
-  visiblename: opam
-  version: 2.0.8
-  origversion: 2.0.8-1
-  status: outdated
-  maintainers:
-    - debian-ocaml-maint@lists.debian.org
-    - mehdi@debian.org
-    - nicoo@debian.org
-  categories:
-    - misc
-- repo: pardus_21
   subrepo: updates/main
   srcname: opam
   binnames:
@@ -1420,6 +1394,23 @@
   visiblename: opam
   version: 2.0.8
   origversion: 2.0.8-1+deb11u1
+  status: outdated
+  maintainers:
+    - debian-ocaml-maint@lists.debian.org
+    - mehdi@debian.org
+    - nicoo@debian.org
+  categories:
+    - misc
+- repo: pardus_21
+  subrepo: main
+  srcname: opam
+  binnames:
+    - opam
+    - opam-doc
+    - opam-installer
+  visiblename: opam
+  version: 2.0.8
+  origversion: 2.0.8-1
   status: outdated
   maintainers:
     - debian-ocaml-maint@lists.debian.org
@@ -1587,6 +1578,15 @@
     - nicoo@debian.org
   categories:
     - misc
+- repo: scoop
+  subrepo: main
+  binname: opam
+  visiblename: opam
+  version: 2.6.1
+  origversion: null
+  status: newest
+  licenses:
+    - LGPL-2.1-only
 - repo: solus
   srcname: opam
   binname: opam
@@ -1696,23 +1696,6 @@
   categories:
     - universe/misc
 - repo: ubuntu_22_04
-  subrepo: jammy-updates/universe
-  srcname: opam
-  binnames:
-    - opam
-    - opam-doc
-    - opam-installer
-  visiblename: opam
-  version: 2.1.2
-  origversion: 2.1.2-1+deb12u1build0.22.04.1
-  status: outdated
-  maintainers:
-    - debian-ocaml-maint@lists.debian.org
-    - mehdi@debian.org
-    - nicoo@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_22_04
   subrepo: jammy/universe
   srcname: opam
   binnames:
@@ -1722,6 +1705,23 @@
   visiblename: opam
   version: 2.1.2
   origversion: 2.1.2-1
+  status: outdated
+  maintainers:
+    - debian-ocaml-maint@lists.debian.org
+    - mehdi@debian.org
+    - nicoo@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_22_04
+  subrepo: jammy-updates/universe
+  srcname: opam
+  binnames:
+    - opam
+    - opam-doc
+    - opam-installer
+  visiblename: opam
+  version: 2.1.2
+  origversion: 2.1.2-1+deb12u1build0.22.04.1
   status: outdated
   maintainers:
     - debian-ocaml-maint@lists.debian.org
