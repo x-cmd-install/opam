@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 5 | 6 | 1 | 7 | 16 |
-| last60d | 2026-10-26 | 0 | 13 | 15 | 2 | 17 | 42 |
-| 90d | 2026-09-26 | 1 | 28 | 31 | 6 | 37 | 80 |
-| last180d | 2026-06-28 | 7 | 99 | 60 | 27 | 93 | 279 |
-| 360d | 2025-12-30 | 8 | 165 | 76 | 48 | 125 | 477 |
-| last720d | 2025-01-04 | 18 | 365 | 118 | 118 | 267 | 1049 |
+| 30d | 2026-11-26 | 0 | 5 | 6 | 1 | 4 | 16 |
+| last60d | 2026-10-27 | 0 | 13 | 15 | 2 | 17 | 42 |
+| 90d | 2026-09-27 | 1 | 28 | 31 | 6 | 37 | 80 |
+| last180d | 2026-06-29 | 7 | 96 | 60 | 27 | 89 | 279 |
+| 360d | 2025-12-31 | 8 | 165 | 76 | 48 | 125 | 477 |
+| last720d | 2025-01-05 | 18 | 365 | 118 | 118 | 266 | 1049 |
 
 ## Release assets
 
@@ -98,25 +98,6 @@ Lowest-scoring checks:
 | [opam-full-2.6.1.tar.gz](https://github.com/ocaml/opam/releases/download/2.6.1/opam-full-2.6.1.tar.gz) | 15.1 MiB | `native/unknown` |
 | [opam-full-2.6.1.tar.gz.sig](https://github.com/ocaml/opam/releases/download/2.6.1/opam-full-2.6.1.tar.gz.sig) | 594 B | `other` |
 
-## Distribution status
-
-Reported by **132** distros on [repology.org](https://repology.org/project/opam). **33** are ✅ on the latest upstream release, **78** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.6.1` | ✅ latest |
-| Debian 14 | `2.6.1` | ✅ latest |
-| Debian 13 | `2.3.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.5.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.1.5` | ⚠️ outdated |
-| Arch | `2.6.1` | ✅ latest |
-| Homebrew | `HEAD` | 🔄 rolling |
-| Fedora rawhide | `2.6.1` | ✅ latest |
-| Nix unstable | `2.6.1` | ✅ latest |
-| Void | `2.6.1` | ✅ latest |
-| Alpine edge | `2.6.1` | ✅ latest |
-| openSUSE Tumbleweed | `2.6.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for opam lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `opam` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -126,4 +107,4 @@ Install metadata for opam lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:25:10Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:58:24Z._
